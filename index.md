@@ -10,7 +10,7 @@ Samuel Cheng</a>. Before that, I completed my Master’s degree at California St
 
 
 ## News
-- **Nov. 2026** Five papers have been accepted to AAAI 2027.
+- **Dec. 2026** Five papers have been accepted to AAAI 2027.
 <!-- - **Sept. 2025** Our paper about LLM fine-tuning is accepted to NeurIPS 2025. -->
 
 {% include_relative _includes/publications.md %}
